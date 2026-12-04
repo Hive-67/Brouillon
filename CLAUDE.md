@@ -19,6 +19,7 @@ Adresse : https://hive-67.github.io/Brouillon/feuille-placement/
 - Données gardées dans le navigateur (localStorage). Partage entre PC : Fichier → Enregistrer / Ouvrir une copie (.json).
 - **Aucune vraie donnée SNCF dans ce dépôt** : l'exemple est inventé (numéros, voies, interventions). Hive est salarié, on ne met aucun document interne en ligne.
 - Séries d'engins réglables (nom, matériel, débuts de numéro, couleur) ; colonnes réglables ; tout est modifiable et annulable.
+- Style et mouvements suivent le skill `apple-design` (dépôt Hive-67/HiveSkills) : ressorts sans rebond, lignes qui s'écartent en direct au glisser, barre translucide, en-têtes de créneau collants, réponse dès l'appui. Le garder si on retouche.
 
 ## Le reste
 Vidé par Hive le 11/11/2026. Tout ce qui était là (bac d'essai, `coque-jeu/`, `jeu-cartes/`, `fenetres/`, `refonte/`, `plan-workflow-dev/`, `presentation-hive/`, `ruche/`) est gardé dans la branche `archive/avant-nettoyage-2026-11-11`.
