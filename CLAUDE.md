@@ -1,6 +1,6 @@
 # Brouillon — règles
 
-Ce dépôt ne contient plus qu'une chose : **le store de Nolan**.
+Ce dépôt contient **le store de Nolan** et **la maquette Feuille de Placement**.
 
 ## `store/` : NolanGame
 Le store de jeux (PWA installable sur mobile et tablette 10 pouces).
@@ -10,6 +10,15 @@ Adresse : https://hive-67.github.io/Brouillon/store/
 - On n'y touche que si Hive parle du store ou de NolanGame.
 - Le détail est dans `store/CLAUDE.md`.
 - GitHub Pages ne sert que `main` : le store vit donc dans `main`, dossier `store/`. La branche `store` est vide de contenu utile, on ne s'en sert pas.
+
+## `feuille-placement/` : maquette Feuille de Placement
+Refonte, en démo, d'une feuille de placement d'engins de dépôt (outil intranet fait par un collègue de Hive).
+Adresse : https://hive-67.github.io/Brouillon/feuille-placement/
+
+- Un seul fichier `index.html`, aucun appel Internet (pas de police, pas de bibliothèque en ligne) : il doit pouvoir être copié tel quel sur un intranet ou ouvert depuis un dossier.
+- Données gardées dans le navigateur (localStorage). Partage entre PC : Fichier → Enregistrer / Ouvrir une copie (.json).
+- **Aucune vraie donnée SNCF dans ce dépôt** : l'exemple est inventé (numéros, voies, interventions). Hive est salarié, on ne met aucun document interne en ligne.
+- Séries d'engins réglables (nom, matériel, débuts de numéro, couleur) ; colonnes réglables ; tout est modifiable et annulable.
 
 ## Le reste
 Vidé par Hive le 11/11/2026. Tout ce qui était là (bac d'essai, `coque-jeu/`, `jeu-cartes/`, `fenetres/`, `refonte/`, `plan-workflow-dev/`, `presentation-hive/`, `ruche/`) est gardé dans la branche `archive/avant-nettoyage-2026-11-11`.
