@@ -24,3 +24,8 @@ Adresse : https://hive-67.github.io/Brouillon/feuille-placement/
 ## Le reste
 Vidé par Hive le 11/11/2026. Tout ce qui était là (bac d'essai, `coque-jeu/`, `jeu-cartes/`, `fenetres/`, `refonte/`, `plan-workflow-dev/`, `presentation-hive/`, `ruche/`) est gardé dans la branche `archive/avant-nettoyage-2026-11-11`.
 La page « Le système Hive » (`ruche/`) vit maintenant dans DigiHive : dépôt `Hive-67/digihive-site`, branche `page-systeme-hive`.
+
+
+## Les notes de séance
+
+À la fin de chaque séance où du travail a été fait ou une décision prise, ajoute une note dans LaRuche, branche v5, fichier notes/AAAA-MM-JJ.md (date de Paris), au format décrit dans notes/README.md. Avant d'écrire, récupère la dernière version ; en cas de conflit au moment de pousser, récupère de nouveau et réessaie. Si tu ne peux pas écrire dans LaRuche, dis-le clairement à Hive à la fin de la séance.
