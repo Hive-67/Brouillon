@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bunker News · Le Bunker</title>
+<meta name="description" content="Bunker News : les news gaming du moment, réunies au même endroit, dans le style BunkerLabs.">
+<meta name="theme-color" content="#07070a">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bunker News">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+<script src="app.js?v=1" defer></script>
+</head>
+<body>
+
+<header class="entete">
+  <div class="entete__interieur">
+    <a class="entete__marque" href="./" aria-label="Bunker News, retour en haut">
+      <svg class="entete__logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="4,20 4,4 8,4 16,14 16,4 20,4 20,20 16,20 8,10 8,20"/></svg>
+      <span>Bunker<span class="accentue">News</span></span>
+    </a>
+    <span class="entete__version">v0.1</span>
+    <button class="bouton bouton--petit" type="button" data-actualiser>Actualiser</button>
+  </div>
+</header>
+
+<section class="hero labo">
+  <div class="conteneur hero__contenu">
+    <span class="etiquette-section">BunkerLabs</span>
+    <h1>Bunker<span class="accentue">News</span></h1>
+    <p class="devise">Les news gaming du moment, au même endroit.</p>
+    <p class="badge">Bêta permanente</p>
+    <p class="accroche">Touche un article pour le lire sur le site de son éditeur. Garde de côté ceux que tu veux lire plus tard.</p>
+
+    <section class="pouls" aria-label="Le fil en ce moment">
+      <p class="pouls__tete"><span class="pouls__etat" data-etat="charge" data-pouls-etat>Chargement</span><span>Le fil en ce moment</span></p>
+      <dl class="pouls__chiffres">
+        <div><dt>articles</dt><dd data-pouls="articles">…</dd></div>
+        <div><dt>sources</dt><dd data-pouls="sources">…</dd></div>
+        <div><dt>depuis 24 h</dt><dd data-pouls="jour">…</dd></div>
+        <div><dt>à lire plus tard</dt><dd data-pouls="sauves">0</dd></div>
+      </dl>
+      <p class="pouls__dernier" data-pouls-dernier></p>
+    </section>
+  </div>
+</section>
+
+<main id="contenu" class="labo principal">
+  <div class="conteneur">
+
+    <div class="outils">
+      <label class="recherche">
+        <span class="recherche__libelle">Chercher</span>
+        <input type="search" data-recherche placeholder="Un jeu, un studio, une console" autocomplete="off" enterkeyhint="search">
+      </label>
+      <div class="puces" role="group" aria-label="Filtrer par sujet" data-puces>
+        <button class="puce" type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+        <button class="puce" type="button" data-filtre="pc" aria-pressed="false">PC</button>
+        <button class="puce" type="button" data-filtre="playstation" aria-pressed="false">PlayStation</button>
+        <button class="puce" type="button" data-filtre="xbox" aria-pressed="false">Xbox</button>
+        <button class="puce" type="button" data-filtre="switch" aria-pressed="false">Nintendo</button>
+        <button class="puce" type="button" data-filtre="destiny" aria-pressed="false">Destiny 2</button>
+      </div>
+      <div class="vues" role="group" aria-label="Choisir la vue">
+        <button class="vue" type="button" data-vue="fil" aria-pressed="true">Le fil</button>
+        <button class="vue" type="button" data-vue="sauves" aria-pressed="false">À lire plus tard</button>
+      </div>
+    </div>
+
+    <div class="section__entete">
+      <span class="etiquette-section" data-titre-etiquette>À la une</span>
+      <h2 class="section__titre" data-titre>Les <span class="accentue">dernières</span> news</h2>
+    </div>
+
+    <div class="message" data-message hidden></div>
+    <div class="grille" data-liste aria-live="polite"></div>
+    <div class="plus"><button class="bouton" type="button" data-plus hidden>Voir plus</button></div>
+
+    <noscript><p class="message">Bunker News a besoin de JavaScript. Active-le et recharge la page.</p></noscript>
+  </div>
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__contenu">
+    <p class="pied__titre">Bunker<span class="accentue">News</span></p>
+    <p class="pied__texte">Les titres et résumés viennent des flux publics de leurs éditeurs : jeuxvideo.com, GamerGen, Gameblog, IGN France, JeuxActu et ActuGaming. Chaque article s'ouvre sur le site de celui qui l'a écrit.</p>
+    <p class="pied__texte">Une appli de BunkerLabs, le labo du Bunker.</p>
+    <a class="bouton" href="https://discord.gg/4tNUFBUH3G" target="_blank" rel="noopener">Rejoindre le Discord</a>
+  </div>
+</footer>
+
+</body>
+</html>

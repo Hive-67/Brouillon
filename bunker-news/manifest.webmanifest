@@ -1,0 +1,15 @@
+{
+  "name": "Bunker News",
+  "short_name": "Bunker News",
+  "description": "Les news gaming du moment, dans le style BunkerLabs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07070a",
+  "theme_color": "#07070a",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
